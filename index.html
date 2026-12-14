@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibragim — Software Engineer & Information Systems</title>
+  <meta name="description" content="Ibragim — software engineer and Information Systems master's student building self-hosted AI systems, with a focus on privacy and security.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    (function () {
+      // Follow the visitor's device setting (light/dark) unless they picked one with the toggle.
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" aria-label="Home">ib<span class="logo-dot">.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#building">Building</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="eyebrow mono reveal">// software engineer · M.S. Information Systems</p>
+        <h1 class="reveal">
+          Hi, I'm Ibragim.<br>
+          I build <span class="scribble">AI systems</span><br>
+          people can <em>trust</em>.
+        </h1>
+        <p class="lead reveal">
+          I design and run self-hosted AI infrastructure — agents, local models and secure
+          messaging — with a focus on privacy, security and real-world reliability.
+          Currently looking for <strong>internships</strong> in software engineering &amp; AI.
+        </p>
+        <div class="cta reveal">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="https://github.com/Ibragim1224" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="gh"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Hand-drawn hero illustration: a little robot living on a Mac mini -->
+      <figure class="hero-art reveal" aria-label="Hand-drawn illustration of a small robot sitting on a Mac mini, chatting through a paper plane">
+        <svg viewBox="0 0 420 380" class="doodle" role="img">
+          <title>A tiny robot on a home server</title>
+          <!-- desk line -->
+          <path class="ink thin" d="M20 318 C 110 314, 300 322, 400 316"/>
+          <!-- mac mini box -->
+          <path class="fill-soft ink" d="M92 262 C 91 250, 96 246, 110 245 L 300 243 C 316 243, 320 249, 320 260 L 321 296 C 321 309, 315 312, 302 312 L 108 314 C 95 314, 92 309, 92 298 Z"/>
+          <path class="ink thin" d="M104 296 C 160 294, 250 295, 308 293"/>
+          <circle class="accent-fill" cx="292" cy="280" r="3.5"/>
+          <path class="ink thin" d="M120 279 l 22 -1 M150 278 l 8 0"/>
+          <!-- robot body -->
+          <path class="fill-bg ink" d="M162 244 C 160 214, 166 198, 180 196 L 238 194 C 252 194, 258 204, 258 222 L 259 244"/>
+          <!-- robot head -->
+          <path class="fill-bg ink" d="M150 128 C 148 108, 160 98, 180 97 L 242 95 C 262 95, 270 106, 270 126 L 271 162 C 271 182, 262 190, 242 191 L 180 192 C 158 192, 151 182, 151 164 Z"/>
+          <!-- antenna -->
+          <path class="ink" d="M210 96 C 208 82, 212 72, 210 62"/>
+          <circle class="accent-fill blink" cx="210" cy="58" r="7"/>
+          <!-- face screen -->
+          <path class="screen" d="M170 124 C 170 116, 175 113, 184 113 L 238 112 C 247 112, 251 116, 251 125 L 251 158 C 251 167, 246 171, 237 171 L 184 172 C 174 172, 170 168, 170 159 Z"/>
+          <g class="eyes">
+            <path class="eye" d="M190 136 C 190 133, 196 133, 196 136 L 196 146 C 196 149, 190 149, 190 146 Z"/>
+            <path class="eye" d="M225 135 C 225 132, 231 132, 231 135 L 231 145 C 231 148, 225 148, 225 145 Z"/>
+          </g>
+          <path class="mouth" d="M199 157 C 205 163, 215 163, 221 156"/>
+          <!-- arms: one waving -->
+          <path class="ink" d="M162 220 C 146 224, 138 236, 136 246"/>
+          <g class="wave">
+            <path class="ink" d="M258 214 C 276 206, 288 192, 294 176"/>
+            <path class="ink" d="M290 170 c -4 -6, 2 -12, 7 -8 c 5 -6, 12 0, 8 6 c 4 4, -2 10, -6 7"/>
+          </g>
+          <!-- paper plane message -->
+          <g class="plane">
+            <path class="fill-bg ink" d="M318 92 L 392 62 L 360 124 L 346 104 Z"/>
+            <path class="ink thin" d="M346 104 L 392 62"/>
+            <path class="ink thin dash" d="M310 110 C 290 122, 284 140, 296 150"/>
+          </g>
+          <!-- chat bubble -->
+          <path class="fill-bg ink" d="M40 120 C 40 102, 52 94, 70 94 L 118 93 C 134 93, 142 102, 142 116 C 142 132, 134 140, 118 140 L 76 141 L 58 156 L 62 140 C 48 138, 40 132, 40 120 Z"/>
+          <path class="ink thin" d="M62 112 l 56 -1 M62 124 l 36 0"/>
+          <!-- lock badge -->
+          <g class="lock">
+            <path class="ink" d="M58 214 C 58 198, 66 190, 78 190 C 90 190, 98 198, 98 214"/>
+            <path class="fill-accent ink" d="M48 214 L 108 213 C 112 213, 113 215, 113 219 L 113 252 C 113 256, 111 258, 107 258 L 50 259 C 46 259, 45 257, 45 253 L 45 218 C 45 215, 46 214, 48 214 Z"/>
+            <circle class="ink-fill" cx="79" cy="232" r="5"/>
+            <path class="ink" d="M79 236 L 79 245"/>
+          </g>
+          <!-- sparkles -->
+          <path class="ink thin" d="M330 200 l 0 14 M323 207 l 14 0"/>
+          <path class="ink thin" d="M372 168 l 0 9 M367.5 172.5 l 9 0"/>
+          <path class="ink thin" d="M120 60 l 0 10 M115 65 l 10 0"/>
+        </svg>
+        <figcaption class="note">my AI lives here ↴</figcaption>
+      </figure>
+    </section>
+
+    <!-- QUICK FACTS -->
+    <section class="wrap facts reveal" aria-label="Highlights">
+      <div class="fact"><span class="fact-num">B.S.</span><span class="fact-label">Software Engineering</span></div>
+      <div class="fact"><span class="fact-num">M.S.</span><span class="fact-label">Information Systems <em>(in progress)</em></span></div>
+      <div class="fact"><span class="fact-num">24/7</span><span class="fact-label">self-hosted AI server I run</span></div>
+      <div class="fact"><span class="fact-num">0</span><span class="fact-label">critical findings in its security audit</span></div>
+    </section>
+
+    <!-- WORK -->
+    <section class="wrap section" id="work">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">01 — selected work</p>
+        <h2>Featured project</h2>
+      </div>
+
+      <article class="case reveal">
+        <div class="case-top">
+          <div>
+            <p class="tag-line mono">Infrastructure · AI · Security</p>
+            <h3>Self-hosted AI Agent Server</h3>
+            <p class="case-sub">An always-on personal AI assistant running on a home Mac mini, reachable securely from my phone.</p>
+          </div>
+          <span class="status"><span class="pulse"></span>Live</span>
+        </div>
+
+        <!-- Architecture diagram -->
+        <div class="arch" role="img" aria-label="Architecture: phone talks to a Telegram bot, which reaches the OpenClaw gateway on a Mac mini; the gateway calls a local Gemma model through Ollama, with a cloud model as an option.">
+          <div class="arch-node"><span class="arch-k mono">client</span>Phone · Telegram</div>
+          <div class="arch-arrow" aria-hidden="true"><span>pairing-only DMs</span></div>
+          <div class="arch-node arch-main"><span class="arch-k mono">mac mini · 127.0.0.1</span>OpenClaw Gateway</div>
+          <div class="arch-arrow" aria-hidden="true"><span>local inference</span></div>
+          <div class="arch-node"><span class="arch-k mono">ollama · gpu</span>Gemma 4 (local LLM)</div>
+        </div>
+
+        <div class="case-grid">
+          <div>
+            <h4>What I built</h4>
+            <ul class="ticks">
+              <li>Always-on AI gateway (OpenClaw) running as a macOS launch service, surviving reboots.</li>
+              <li>Local LLM inference with <span class="mono">Ollama</span> + Gemma on Apple-silicon GPU — zero per-message cost.</li>
+              <li>Telegram bot interface with <strong>pairing-based access control</strong>: only approved accounts can talk to the agent.</li>
+              <li>Remote administration over SSH with Ed25519 keys; Docker via Colima for isolated tooling.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Security decisions</h4>
+            <ul class="ticks">
+              <li>Gateway and model server bound to <span class="mono">loopback only</span> — nothing exposed to the network.</li>
+              <li>Token-authenticated gateway; agent tools restricted to messaging, no shell or arbitrary file access.</li>
+              <li>Group chats disabled; scoped, budget-capped API keys for cloud models.</li>
+              <li>FileVault, firewall and hardened macOS baseline; security audit with <strong>0 critical findings</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="incident">
+          <p class="incident-label mono">⚑ incident response</p>
+          <p>During setup a bot credential was accidentally written into a config identifier and logs. I detected it during
+            verification, <strong>revoked and rotated</strong> the token, removed the compromised account from the config and
+            re-audited the system — then documented the safeguard so it can't happen again.</p>
+        </div>
+
+        <div class="chips">
+          <span>macOS</span><span>OpenClaw</span><span>Ollama</span><span>LLMs</span><span>Telegram Bot API</span>
+          <span>SSH</span><span>Docker / Colima</span><span>launchd</span><span>Security hardening</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- BUILDING -->
+    <section class="wrap section" id="building">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">02 — in progress</p>
+        <h2>What I'm building next</h2>
+        <p class="section-lead">Three connected projects, developed with help from a team of AI agents running on my server.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path class="ink" d="M32 6 C 22 12, 14 12, 10 12 C 10 34, 16 50, 32 58 C 48 50, 54 34, 54 12 C 50 12, 42 12, 32 6 Z"/><path class="ink" d="M22 32 l 7 7 l 14 -15"/></svg>
+          </div>
+          <p class="tag-line mono">research · product</p>
+          <h3>AI Privacy &amp; Data Ownership</h3>
+          <p>People share personal data across ChatGPT, Claude and Gemini. I'm researching how each platform stores and exports
+            that data, and building a tool that organizes user-authorized exports locally — so people can see and control what
+            they've shared.</p>
+          <span class="phase mono">phase: research</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path class="ink" d="M14 22 C 14 14, 20 10, 28 10 L 46 10 C 52 10, 56 14, 56 22 L 56 36 C 56 44, 52 48, 44 48 L 28 48 L 16 56 L 18 46 C 15 44, 14 40, 14 36 Z"/><path class="ink" d="M26 26 l 0 6 M44 26 l 0 6 M28 38 C 32 41, 38 41, 42 38"/></svg>
+          </div>
+          <p class="tag-line mono">product · agents</p>
+          <h3>Personal AI Assistant</h3>
+          <p>A companion rather than a chatbot: consistent personality, long-term memory, voice, and the ability to complete
+            tasks through authorized tools. Built on top of my self-hosted server, with permissions added one at a time.</p>
+          <span class="phase mono">phase: v1 running</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path class="ink" d="M12 52 L 16 40 L 44 12 C 47 9, 51 9, 54 12 C 57 15, 57 19, 54 22 L 26 50 Z"/><path class="ink" d="M40 16 l 8 8 M12 52 l 12 -2"/></svg>
+          </div>
+          <p class="tag-line mono">nlp · utility</p>
+          <h3>Write-in-Your-Voice</h3>
+          <p>A writing tool that learns <em>your</em> style and adapts tone for different audiences — improving clarity and
+            readability while preserving meaning. Designed as a module of the personal assistant.</p>
+          <span class="phase mono">phase: design</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="wrap section about" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow mono">03 — about</p>
+        <h2>A bit about me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a software engineer with a <strong>B.S. in Software Engineering</strong>, now pursuing a
+            <strong>Master's in Information Systems</strong>. I like the space where engineering meets people: systems that
+            are useful day to day, and that respect the data people trust them with.</p>
+          <p>Lately I've been going deep on <strong>AI agents and self-hosting</strong> — running models locally,
+            wiring them to real interfaces, and thinking hard about what an agent should and shouldn't be allowed to do.</p>
+          <p class="note inline">open to internships — let's talk!</p>
+        </div>
+        <div class="skills reveal">
+          <div class="skill-group">
+            <h4 class="mono">build</h4>
+            <p>Python · JavaScript · Dart / Flutter · HTML &amp; CSS · Git</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">ai</h4>
+            <p>LLM agents · local models (Ollama) · prompt design · TensorFlow Lite</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">systems</h4>
+            <p>macOS / Unix · SSH · Docker · service management · security hardening</p>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">interests</h4>
+            <p>privacy · information systems · human-centered AI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="wrap section contact" id="contact">
+      <div class="contact-box reveal">
+        <svg class="contact-doodle" viewBox="0 0 120 60" aria-hidden="true"><path class="ink" d="M6 40 C 30 10, 60 54, 84 22 C 92 12, 102 12, 110 18"/><path class="ink" d="M100 10 L 112 18 L 100 26"/></svg>
+        <p class="eyebrow mono">04 — contact</p>
+        <h2>Let's build something.</h2>
+        <p class="section-lead">I'm looking for software engineering and AI internships. The best way to reach me is below.</p>
+        <div class="cta">
+          <!-- TODO: add email and LinkedIn when ready, e.g.
+               <a class="btn btn-primary" href="mailto:you@example.com">Email me</a>
+               <a class="btn btn-ghost" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a> -->
+          <a class="btn btn-primary" href="https://github.com/Ibragim1224" target="_blank" rel="noopener">GitHub · Ibragim1224</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p class="mono">© <span id="year">2026</span> Ibragim · hand-built, no templates</p>
+    <a href="#top" class="mono">back to top ↑</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
