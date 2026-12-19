@@ -324,3 +324,50 @@ h4 { margin: 0 0 12px; font-size: 15px; }
   .shots figure { flex: 0 0 58%; max-width: 240px; scroll-snap-align: start; }
   .shots-note { text-align: left; }
 }
+
+/* ============ Robot mini game ============ */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.bot-btn {
+  position: absolute; left: 34%; top: 12%; width: 32%; height: 54%;
+  background: none; border: 0; padding: 0; cursor: pointer; border-radius: 24px;
+}
+.hero-art.playing { touch-action: none; user-select: none; -webkit-user-select: none; }
+.hero-art.playing .bot-btn { pointer-events: none; }
+.hero-art.playing .doodle { cursor: ew-resize; }
+
+/* Mac mini slides down into the desk, and back up at the end */
+.doodle #mini { transition: transform .7s var(--ease) .15s, opacity .7s var(--ease) .15s; }
+.playing .doodle #mini { transform: translateY(70px); opacity: 0; }
+.playing .doodle .wave { animation: none; }
+
+/* Lock opens, then floats away; comes back closed at the end */
+.doodle .shackle { transform-box: fill-box; transform-origin: 100% 100%; transition: transform .4s var(--ease); }
+.playing .doodle .shackle { transform: translateY(-12px) rotate(25deg); }
+.playing .doodle .lock { animation: lockAway .8s var(--ease) .45s forwards; }
+.ended .doodle .lock { animation: lockBack .8s var(--ease), float 5s ease-in-out .8s infinite reverse; }
+@keyframes lockAway { to { transform: translate(-40px, -90px) rotate(-20deg) scale(.6); opacity: 0; } }
+@keyframes lockBack { from { transform: translate(-40px, -90px) rotate(-20deg) scale(.6); opacity: 0; } }
+
+/* Paper plane flies off, and lands back at the end */
+.playing .doodle .plane { animation: fly 1.1s var(--ease) forwards; }
+.ended .doodle .plane { animation: land 1s var(--ease), float 4s ease-in-out 1s infinite; }
+@keyframes fly { to { transform: translate(160px, -170px) rotate(14deg); opacity: 0; } }
+@keyframes land { from { transform: translate(-120px, -160px) rotate(-10deg); opacity: 0; } }
+
+/* Chat bubble (moved by script to follow the robot) */
+.doodle .chat-lines { transition: opacity .3s; }
+.playing .doodle .chat-lines, .ended .doodle .chat-lines { opacity: 0; }
+.doodle #chat { font-family: var(--hand); font-size: 15px; font-weight: 700; fill: var(--fg); text-anchor: middle; }
+
+/* Falling items */
+.doodle .item rect { fill: var(--bg); stroke-width: 2; }
+.doodle .item text { font-family: var(--mono); font-size: 11px; text-anchor: middle; }
+.doodle .item.task rect { stroke: var(--accent); }
+.doodle .item.task text { fill: var(--fg); }
+.doodle .item.burn rect { stroke: #e5484d; stroke-dasharray: 4 3; }
+.doodle .item.burn text { fill: #e5484d; }
+.doodle .item.hit rect { fill: var(--accent); stroke: var(--accent); stroke-dasharray: none; }
+.doodle .item.hit text { fill: var(--accent-ink); }
+.doodle .item.burn.hit rect { fill: #e5484d; stroke: #e5484d; }
+.doodle .item.burn.hit text { fill: #fff; }
+.doodle .item.gone { opacity: 0; transition: opacity .3s; }
