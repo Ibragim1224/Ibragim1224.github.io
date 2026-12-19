@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ibragim — Software Engineer & Information Systems</title>
-  <meta name="description" content="Ibragim — software engineer and Information Systems master's student building self-hosted AI systems, with a focus on privacy and security.">
+  <meta name="description" content="Ibragim — software engineer and M.S. Information Systems student at La Roche University. Builds a 24/7 multi-agent AI lab and a privacy-first offline iPhone app.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -44,16 +44,16 @@
     <!-- HERO -->
     <section class="hero wrap" id="top">
       <div class="hero-text">
-        <p class="eyebrow mono reveal">// software engineer · M.S. Information Systems</p>
+        <p class="eyebrow mono reveal">// software engineer · M.S. Information Systems @ La Roche University</p>
         <h1 class="reveal">
           Hi, I'm Ibragim.<br>
           I build <span class="scribble">AI systems</span><br>
           people can <em>trust</em>.
         </h1>
         <p class="lead reveal">
-          I design and run self-hosted AI infrastructure — agents, local models and secure
-          messaging — with a focus on privacy, security and real-world reliability.
-          Currently looking for <strong>internships</strong> in software engineering &amp; AI.
+          I run a 24/7 team of AI agents that ships real code, and I build privacy-first apps,
+          like an offline iPhone app that finds private data in your AI chats.
+          Graduating <strong>May 2027</strong> and looking for <strong>internships</strong> in software engineering &amp; AI.
         </p>
         <div class="cta reveal">
           <a class="btn btn-primary" href="#work">See my work</a>
@@ -123,68 +123,130 @@
     <!-- QUICK FACTS -->
     <section class="wrap facts reveal" aria-label="Highlights">
       <div class="fact"><span class="fact-num">B.S.</span><span class="fact-label">Software Engineering</span></div>
-      <div class="fact"><span class="fact-num">M.S.</span><span class="fact-label">Information Systems <em>(in progress)</em></span></div>
-      <div class="fact"><span class="fact-num">24/7</span><span class="fact-label">self-hosted AI server I run</span></div>
-      <div class="fact"><span class="fact-num">0</span><span class="fact-label">critical findings in its security audit</span></div>
+      <div class="fact"><span class="fact-num">M.S.</span><span class="fact-label">Information Systems · GPA 3.84 <em>(May 2027)</em></span></div>
+      <div class="fact"><span class="fact-num">5</span><span class="fact-label">AI agents running 24/7 in my lab</span></div>
+      <div class="fact"><span class="fact-num">−89%</span><span class="fact-label">cost per agent coding run</span></div>
     </section>
 
     <!-- WORK -->
     <section class="wrap section" id="work">
       <div class="section-head reveal">
         <p class="eyebrow mono">01 — selected work</p>
-        <h2>Featured project</h2>
+        <h2>Featured projects</h2>
       </div>
 
+      <!-- AI LAB -->
       <article class="case reveal">
         <div class="case-top">
           <div>
-            <p class="tag-line mono">Infrastructure · AI · Security</p>
-            <h3>Self-hosted AI Agent Server</h3>
-            <p class="case-sub">An always-on personal AI assistant running on a home Mac mini, reachable securely from my phone.</p>
+            <p class="tag-line mono">AI agents · DevOps · Cost engineering</p>
+            <h3>AI Lab: a 24/7 team of AI agents</h3>
+            <p class="case-sub">A multi-agent AI team that runs around the clock on a home Mac mini. I manage it from my phone,
+              and it builds real software through GitHub issues and pull requests.</p>
           </div>
-          <span class="status"><span class="pulse"></span>Live</span>
+          <span class="status"><span class="pulse"></span>Running 24/7</span>
         </div>
 
-        <!-- Architecture diagram -->
-        <div class="arch" role="img" aria-label="Architecture: phone talks to a Telegram bot, which reaches the OpenClaw gateway on a Mac mini; the gateway calls a local Gemma model through Ollama, with a cloud model as an option.">
-          <div class="arch-node"><span class="arch-k mono">client</span>Phone · Telegram</div>
-          <div class="arch-arrow" aria-hidden="true"><span>pairing-only DMs</span></div>
-          <div class="arch-node arch-main"><span class="arch-k mono">mac mini · 127.0.0.1</span>OpenClaw Gateway</div>
-          <div class="arch-arrow" aria-hidden="true"><span>local inference</span></div>
-          <div class="arch-node"><span class="arch-k mono">ollama · gpu</span>Gemma 4 (local LLM)</div>
+        <!-- Workflow diagram -->
+        <div class="arch" role="img" aria-label="Workflow: I approve a task from my phone, the Coordinator agent plans it, the Developer agent opens a pull request, then CI and the Reviewer agent check it before merge.">
+          <div class="arch-node"><span class="arch-k mono">me · phone</span>I approve a task</div>
+          <div class="arch-arrow" aria-hidden="true"><span>plans &amp; assigns</span></div>
+          <div class="arch-node arch-main"><span class="arch-k mono">coordinator agent</span>Team builds it</div>
+          <div class="arch-arrow" aria-hidden="true"><span>pull request</span></div>
+          <div class="arch-node"><span class="arch-k mono">quality gates</span>CI + Reviewer agent</div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><span class="metric-num">$1.30 → $0.14</span><span class="metric-label">cost per Developer run (−89%)</span></div>
+          <div class="metric"><span class="metric-num">4.4 s → 0.05 s</span><span class="metric-label">slow detector found &amp; fixed</span></div>
+          <div class="metric"><span class="metric-num">Linux + macOS</span><span class="metric-label">CI on every pull request</span></div>
         </div>
 
         <div class="case-grid">
           <div>
-            <h4>What I built</h4>
+            <h4>How the team works</h4>
             <ul class="ticks">
-              <li>Always-on AI gateway (OpenClaw) running as a macOS launch service, surviving reboots.</li>
-              <li>Local LLM inference with <span class="mono">Ollama</span> + Gemma on Apple-silicon GPU — zero per-message cost.</li>
-              <li>Telegram bot interface with <strong>pairing-based access control</strong>: only approved accounts can talk to the agent.</li>
-              <li>Remote administration over SSH with Ed25519 keys; Docker via Colima for isolated tooling.</li>
+              <li><strong>Coordinator</strong> acts as project manager: splits work into GitHub issues and assigns it.</li>
+              <li><strong>Researcher</strong>, <strong>Writer</strong> and <strong>Reviewer</strong> agents handle research, docs and code review.</li>
+              <li><strong>Developer</strong> agent writes code and opens pull requests, then fixes them from PR-comment feedback.</li>
+              <li>I steer everything from my phone through chat, and nothing starts until I add the <span class="mono">ready</span> label.</li>
             </ul>
           </div>
           <div>
-            <h4>Security decisions</h4>
+            <h4>Quality, cost &amp; reliability</h4>
             <ul class="ticks">
-              <li>Gateway and model server bound to <span class="mono">loopback only</span> — nothing exposed to the network.</li>
-              <li>Token-authenticated gateway; agent tools restricted to messaging, no shell or arbitrary file access.</li>
-              <li>Group chats disabled; scoped, budget-capped API keys for cloud models.</li>
-              <li>FileVault, firewall and hardened macOS baseline; security audit with <strong>0 critical findings</strong>.</li>
+              <li>Every PR passes <strong>CI on Linux and macOS</strong> and an <strong>automatic Reviewer</strong> before merge.</li>
+              <li>Free pre-check gates skip runs when there's no work, so idle hours cost nothing.</li>
+              <li>A fresh session per run cut the Developer's cost from about <strong>$1.30 to $0.14</strong>.</li>
+              <li>Watchdog alerts, backups, and a hardened, self-hosted server.</li>
             </ul>
           </div>
         </div>
 
         <div class="incident">
-          <p class="incident-label mono">⚑ incident response</p>
-          <p>During setup a bot credential was accidentally written into a config identifier and logs. I detected it during
-            verification, <strong>revoked and rotated</strong> the token, removed the compromised account from the config and
-            re-audited the system — then documented the safeguard so it can't happen again.</p>
+          <p class="incident-label mono">⚑ caught before merge</p>
+          <p>The automatic Reviewer flagged a <strong>real bug in the Social Security number detector</strong> before it
+            was merged. In another PR, measuring performance showed the card detector was too slow, and the fix took it from
+            <strong>4.4 s to 0.05 s</strong>.</p>
         </div>
 
         <div class="chips">
-          <span>macOS</span><span>OpenClaw</span><span>Ollama</span><span>LLMs</span><span>Telegram Bot API</span>
-          <span>SSH</span><span>Docker / Colima</span><span>launchd</span><span>Security hardening</span>
+          <span>Multi-agent AI</span><span>OpenClaw</span><span>LLMs</span><span>GitHub Actions</span><span>CI/CD</span>
+          <span>Code review automation</span><span>macOS server</span><span>Cost optimization</span>
+        </div>
+      </article>
+
+      <!-- AI DATA OWNERSHIP -->
+      <article class="case reveal" id="ado">
+        <div class="case-top">
+          <div>
+            <p class="tag-line mono">iOS · Privacy · Swift</p>
+            <h3>AI Data Ownership</h3>
+            <p class="case-sub">A 100% offline iPhone app that scans your ChatGPT data export for private information you
+              may have shared, like ID numbers, card numbers and API keys, and helps you clean it up.</p>
+          </div>
+          <span class="status"><span class="pulse"></span>In development</span>
+        </div>
+
+        <div class="shots" role="list" aria-label="App screenshots (sample data)">
+          <figure role="listitem"><img src="img/ado-1-welcome.jpg" alt="Welcome screen: Own your AI data. 100% on your iPhone, no account, always masked." width="460" height="1000" loading="lazy" decoding="async"><figcaption>Welcome</figcaption></figure>
+          <figure role="listitem"><img src="img/ado-5-results.jpg" alt="Results screen with danger, caution and clean counts and masked Social Security numbers." width="460" height="1000" loading="lazy" decoding="async"><figcaption>Masked results</figcaption></figure>
+          <figure role="listitem"><img src="img/ado-7-dashboard-top.jpg" alt="Dashboard with a risk donut chart for 40,000 chats and a bar chart of what was found." width="460" height="1000" loading="lazy" decoding="async"><figcaption>Dashboard</figcaption></figure>
+          <figure role="listitem"><img src="img/ado-recap-score.jpg" alt="Recap slide showing a privacy score of 40 out of 100, needs attention." width="460" height="1000" loading="lazy" decoding="async"><figcaption>Recap slides</figcaption></figure>
+        </div>
+        <p class="shots-note mono">screenshots use fake sample data</p>
+
+        <div class="case-grid">
+          <div>
+            <h4>What it does</h4>
+            <ul class="ticks">
+              <li>Finds sensitive data: <strong>SSNs, payment cards, API keys and tokens, bank and ID numbers</strong>.</li>
+              <li>Shows every finding <strong>masked</strong> (like <span class="mono">***-**-1234</span>), with a privacy score.</li>
+              <li>Dashboard with charts: risk by chat, what was found, and when.</li>
+              <li>Wrapped-style recap slides with a shareable summary card.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>How it's built</h4>
+            <ul class="ticks">
+              <li><strong>Swift, SwiftUI and Swift Charts</strong>; nothing leaves the phone: no account, no network, no analytics.</li>
+              <li>Detection engine is a tested Swift package (Luhn check for cards, handles large exports).</li>
+              <li>The core was built by my <strong>AI Lab</strong> agents; I built the iPhone app on top, with Claude Code.</li>
+              <li>Public on GitHub, with CI on Linux and macOS.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-links">
+          <a class="btn btn-ghost" href="https://github.com/Ibragim1224/ai-data-ownership" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="gh"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            View the code
+          </a>
+        </div>
+
+        <div class="chips">
+          <span>Swift</span><span>SwiftUI</span><span>Swift Charts</span><span>iOS</span><span>Privacy by design</span>
+          <span>Regex &amp; validation</span><span>Unit testing</span>
         </div>
       </article>
     </section>
@@ -194,22 +256,10 @@
       <div class="section-head reveal">
         <p class="eyebrow mono">02 — in progress</p>
         <h2>What I'm building next</h2>
-        <p class="section-lead">Three connected projects, developed with help from a team of AI agents running on my server.</p>
+        <p class="section-lead">Next ideas for the AI Lab, built on the same self-hosted server.</p>
       </div>
 
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 64 64"><path class="ink" d="M32 6 C 22 12, 14 12, 10 12 C 10 34, 16 50, 32 58 C 48 50, 54 34, 54 12 C 50 12, 42 12, 32 6 Z"/><path class="ink" d="M22 32 l 7 7 l 14 -15"/></svg>
-          </div>
-          <p class="tag-line mono">research · product</p>
-          <h3>AI Privacy &amp; Data Ownership</h3>
-          <p>People share personal data across ChatGPT, Claude and Gemini. I'm researching how each platform stores and exports
-            that data, and building a tool that organizes user-authorized exports locally — so people can see and control what
-            they've shared.</p>
-          <span class="phase mono">phase: research</span>
-        </article>
-
+      <div class="cards cards-2">
         <article class="card reveal">
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 64 64"><path class="ink" d="M14 22 C 14 14, 20 10, 28 10 L 46 10 C 52 10, 56 14, 56 22 L 56 36 C 56 44, 52 48, 44 48 L 28 48 L 16 56 L 18 46 C 15 44, 14 40, 14 36 Z"/><path class="ink" d="M26 26 l 0 6 M44 26 l 0 6 M28 38 C 32 41, 38 41, 42 38"/></svg>
@@ -242,25 +292,28 @@
       </div>
       <div class="about-grid">
         <div class="about-text reveal">
-          <p>I'm a software engineer with a <strong>B.S. in Software Engineering</strong>, now pursuing a
-            <strong>Master's in Information Systems</strong>. I like the space where engineering meets people: systems that
+          <p>I'm a software engineer with a <strong>B.S. in Software Engineering</strong>, now finishing an
+            <strong>M.S. in Information Systems at La Roche University</strong> in Pittsburgh (GPA 3.84, graduating May 2027). I like the space where engineering meets people: systems that
             are useful day to day, and that respect the data people trust them with.</p>
           <p>Lately I've been going deep on <strong>AI agents and self-hosting</strong> — running models locally,
             wiring them to real interfaces, and thinking hard about what an agent should and shouldn't be allowed to do.</p>
+          <p class="courses"><span class="mono">relevant courses:</span> Cybersecurity &amp; Disaster Recovery · Cloud Computing ·
+            Database Management · Data Mining &amp; Big Data · Systems Analysis &amp; Design · Project Management ·
+            Enterprise Information Systems</p>
           <p class="note inline">open to internships — let's talk!</p>
         </div>
         <div class="skills reveal">
           <div class="skill-group">
             <h4 class="mono">build</h4>
-            <p>Python · JavaScript · Dart / Flutter · HTML &amp; CSS · Git</p>
+            <p>Swift / SwiftUI · Python · Java · JavaScript · Dart / Flutter · HTML &amp; CSS · Git · GitHub Actions</p>
           </div>
           <div class="skill-group">
             <h4 class="mono">ai</h4>
-            <p>LLM agents · local models (Ollama) · prompt design · TensorFlow Lite</p>
+            <p>multi-agent systems · LLM agents · AI-assisted development · local models (Ollama) · prompt design · TensorFlow Lite</p>
           </div>
           <div class="skill-group">
             <h4 class="mono">systems</h4>
-            <p>macOS / Unix · SSH · Docker · service management · security hardening</p>
+            <p>macOS / Unix · SSH · Docker · CI/CD · service management · security hardening</p>
           </div>
           <div class="skill-group">
             <h4 class="mono">interests</h4>
