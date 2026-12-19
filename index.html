@@ -66,34 +66,41 @@
 
       <!-- Hand-drawn hero illustration: a little robot living on a Mac mini -->
       <figure class="hero-art reveal" aria-label="Hand-drawn illustration of a small robot sitting on a Mac mini, chatting through a paper plane">
-        <svg viewBox="0 0 420 380" class="doodle" role="img">
-          <title>A tiny robot on a home server</title>
+        <svg viewBox="0 0 420 380" class="doodle" id="doodle" role="img" aria-labelledby="doodleTitle">
+          <title id="doodleTitle">A tiny robot on a home server</title>
           <!-- desk line -->
           <path class="ink thin" d="M20 318 C 110 314, 300 322, 400 316"/>
           <!-- mac mini box -->
-          <path class="fill-soft ink" d="M92 262 C 91 250, 96 246, 110 245 L 300 243 C 316 243, 320 249, 320 260 L 321 296 C 321 309, 315 312, 302 312 L 108 314 C 95 314, 92 309, 92 298 Z"/>
-          <path class="ink thin" d="M104 296 C 160 294, 250 295, 308 293"/>
-          <circle class="accent-fill" cx="292" cy="280" r="3.5"/>
-          <path class="ink thin" d="M120 279 l 22 -1 M150 278 l 8 0"/>
-          <!-- robot body -->
-          <path class="fill-bg ink" d="M162 244 C 160 214, 166 198, 180 196 L 238 194 C 252 194, 258 204, 258 222 L 259 244"/>
-          <!-- robot head -->
-          <path class="fill-bg ink" d="M150 128 C 148 108, 160 98, 180 97 L 242 95 C 262 95, 270 106, 270 126 L 271 162 C 271 182, 262 190, 242 191 L 180 192 C 158 192, 151 182, 151 164 Z"/>
-          <!-- antenna -->
-          <path class="ink" d="M210 96 C 208 82, 212 72, 210 62"/>
-          <circle class="accent-fill blink" cx="210" cy="58" r="7"/>
-          <!-- face screen -->
-          <path class="screen" d="M170 124 C 170 116, 175 113, 184 113 L 238 112 C 247 112, 251 116, 251 125 L 251 158 C 251 167, 246 171, 237 171 L 184 172 C 174 172, 170 168, 170 159 Z"/>
-          <g class="eyes">
-            <path class="eye" d="M190 136 C 190 133, 196 133, 196 136 L 196 146 C 196 149, 190 149, 190 146 Z"/>
-            <path class="eye" d="M225 135 C 225 132, 231 132, 231 135 L 231 145 C 231 148, 225 148, 225 145 Z"/>
+          <g id="mini">
+            <path class="fill-soft ink" d="M92 262 C 91 250, 96 246, 110 245 L 300 243 C 316 243, 320 249, 320 260 L 321 296 C 321 309, 315 312, 302 312 L 108 314 C 95 314, 92 309, 92 298 Z"/>
+            <path class="ink thin" d="M104 296 C 160 294, 250 295, 308 293"/>
+            <circle class="accent-fill" cx="292" cy="280" r="3.5"/>
+            <path class="ink thin" d="M120 279 l 22 -1 M150 278 l 8 0"/>
           </g>
-          <path class="mouth" d="M199 157 C 205 163, 215 163, 221 156"/>
-          <!-- arms: one waving -->
-          <path class="ink" d="M162 220 C 146 224, 138 236, 136 246"/>
-          <g class="wave">
-            <path class="ink" d="M258 214 C 276 206, 288 192, 294 176"/>
-            <path class="ink" d="M290 170 c -4 -6, 2 -12, 7 -8 c 5 -6, 12 0, 8 6 c 4 4, -2 10, -6 7"/>
+          <!-- lock badge -->
+          <g class="lock">
+            <path class="ink shackle" d="M58 214 C 58 198, 66 190, 78 190 C 90 190, 98 198, 98 214"/>
+            <path class="fill-accent ink" d="M48 214 L 108 213 C 112 213, 113 215, 113 219 L 113 252 C 113 256, 111 258, 107 258 L 50 259 C 46 259, 45 257, 45 253 L 45 218 C 45 215, 46 214, 48 214 Z"/>
+            <circle class="ink-fill" cx="79" cy="232" r="5"/>
+            <path class="ink" d="M79 236 L 79 245"/>
+          </g>
+          <!-- robot (moves during the game) -->
+          <g id="bot">
+            <path class="fill-bg ink" d="M162 244 C 160 214, 166 198, 180 196 L 238 194 C 252 194, 258 204, 258 222 L 259 244"/>
+            <path class="fill-bg ink" d="M150 128 C 148 108, 160 98, 180 97 L 242 95 C 262 95, 270 106, 270 126 L 271 162 C 271 182, 262 190, 242 191 L 180 192 C 158 192, 151 182, 151 164 Z"/>
+            <path class="ink" d="M210 96 C 208 82, 212 72, 210 62"/>
+            <circle class="accent-fill blink" cx="210" cy="58" r="7"/>
+            <path class="screen" d="M170 124 C 170 116, 175 113, 184 113 L 238 112 C 247 112, 251 116, 251 125 L 251 158 C 251 167, 246 171, 237 171 L 184 172 C 174 172, 170 168, 170 159 Z"/>
+            <g class="eyes">
+              <path class="eye" d="M190 136 C 190 133, 196 133, 196 136 L 196 146 C 196 149, 190 149, 190 146 Z"/>
+              <path class="eye" d="M225 135 C 225 132, 231 132, 231 135 L 231 145 C 231 148, 225 148, 225 145 Z"/>
+            </g>
+            <path class="mouth" id="mouth" d="M199 157 C 205 163, 215 163, 221 156"/>
+            <path class="ink" d="M162 220 C 146 224, 138 236, 136 246"/>
+            <g class="wave">
+              <path class="ink" d="M258 214 C 276 206, 288 192, 294 176"/>
+              <path class="ink" d="M290 170 c -4 -6, 2 -12, 7 -8 c 5 -6, 12 0, 8 6 c 4 4, -2 10, -6 7"/>
+            </g>
           </g>
           <!-- paper plane message -->
           <g class="plane">
@@ -102,21 +109,21 @@
             <path class="ink thin dash" d="M310 110 C 290 122, 284 140, 296 150"/>
           </g>
           <!-- chat bubble -->
-          <path class="fill-bg ink" d="M40 120 C 40 102, 52 94, 70 94 L 118 93 C 134 93, 142 102, 142 116 C 142 132, 134 140, 118 140 L 76 141 L 58 156 L 62 140 C 48 138, 40 132, 40 120 Z"/>
-          <path class="ink thin" d="M62 112 l 56 -1 M62 124 l 36 0"/>
-          <!-- lock badge -->
-          <g class="lock">
-            <path class="ink" d="M58 214 C 58 198, 66 190, 78 190 C 90 190, 98 198, 98 214"/>
-            <path class="fill-accent ink" d="M48 214 L 108 213 C 112 213, 113 215, 113 219 L 113 252 C 113 256, 111 258, 107 258 L 50 259 C 46 259, 45 257, 45 253 L 45 218 C 45 215, 46 214, 48 214 Z"/>
-            <circle class="ink-fill" cx="79" cy="232" r="5"/>
-            <path class="ink" d="M79 236 L 79 245"/>
+          <g class="bubble">
+            <path class="fill-bg ink" d="M40 120 C 40 102, 52 94, 70 94 L 118 93 C 134 93, 142 102, 142 116 C 142 132, 134 140, 118 140 L 76 141 L 58 156 L 62 140 C 48 138, 40 132, 40 120 Z"/>
+            <path class="ink thin chat-lines" d="M62 112 l 56 -1 M62 124 l 36 0"/>
+            <text id="chat" x="91" y="123"></text>
           </g>
+          <!-- falling items (game) -->
+          <g id="items"></g>
           <!-- sparkles -->
           <path class="ink thin" d="M330 200 l 0 14 M323 207 l 14 0"/>
           <path class="ink thin" d="M372 168 l 0 9 M367.5 172.5 l 9 0"/>
           <path class="ink thin" d="M120 60 l 0 10 M115 65 l 10 0"/>
         </svg>
-        <figcaption class="note">my AI lives here ↴</figcaption>
+        <button class="bot-btn" id="botBtn" type="button" aria-label="Play a mini game: help the robot catch leaking private data" title="Tap me to play"></button>
+        <figcaption class="note" id="botNote">my AI lives here · tap it ↴</figcaption>
+        <p class="sr-only" id="gameStatus" aria-live="polite"></p>
       </figure>
     </section>
 
