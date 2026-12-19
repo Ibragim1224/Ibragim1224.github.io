@@ -78,7 +78,7 @@
             <path class="ink thin" d="M120 279 l 22 -1 M150 278 l 8 0"/>
           </g>
           <!-- lock badge -->
-          <g class="lock">
+          <g class="lock" id="lock">
             <path class="ink shackle" d="M58 214 C 58 198, 66 190, 78 190 C 90 190, 98 198, 98 214"/>
             <path class="fill-accent ink" d="M48 214 L 108 213 C 112 213, 113 215, 113 219 L 113 252 C 113 256, 111 258, 107 258 L 50 259 C 46 259, 45 257, 45 253 L 45 218 C 45 215, 46 214, 48 214 Z"/>
             <circle class="ink-fill" cx="79" cy="232" r="5"/>
@@ -109,10 +109,12 @@
             <path class="ink thin dash" d="M310 110 C 290 122, 284 140, 296 150"/>
           </g>
           <!-- chat bubble -->
-          <g class="bubble">
-            <path class="fill-bg ink" d="M40 120 C 40 102, 52 94, 70 94 L 118 93 C 134 93, 142 102, 142 116 C 142 132, 134 140, 118 140 L 76 141 L 58 156 L 62 140 C 48 138, 40 132, 40 120 Z"/>
-            <path class="ink thin chat-lines" d="M62 112 l 56 -1 M62 124 l 36 0"/>
-            <text id="chat" x="91" y="123"></text>
+          <g class="bubble" id="bubble">
+            <g id="bubbleShape">
+              <path class="fill-bg ink" d="M40 120 C 40 102, 52 94, 70 94 L 118 93 C 134 93, 142 102, 142 116 C 142 132, 134 140, 118 140 L 76 141 L 58 156 L 62 140 C 48 138, 40 132, 40 120 Z"/>
+              <path class="ink thin chat-lines" d="M62 112 l 56 -1 M62 124 l 36 0"/>
+            </g>
+            <text id="chat" x="91" y="122"></text>
           </g>
           <!-- falling items (game) -->
           <g id="items"></g>
@@ -121,7 +123,7 @@
           <path class="ink thin" d="M372 168 l 0 9 M367.5 172.5 l 9 0"/>
           <path class="ink thin" d="M120 60 l 0 10 M115 65 l 10 0"/>
         </svg>
-        <button class="bot-btn" id="botBtn" type="button" aria-label="Play a mini game: help the robot catch leaking private data" title="Tap me to play"></button>
+        <button class="bot-btn" id="botBtn" type="button" aria-label="Play a mini game: help the AI robot finish tasks without burning your token budget" title="Tap me to play"></button>
         <figcaption class="note" id="botNote">my AI lives here · tap it ↴</figcaption>
         <p class="sr-only" id="gameStatus" aria-live="polite"></p>
       </figure>
