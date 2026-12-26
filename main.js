@@ -3,13 +3,15 @@ const root = document.documentElement;
 document.getElementById('themeToggle').addEventListener('click', () => {
   const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   root.setAttribute('data-theme', next);
-  localStorage.setItem('theme', next);
+  try { localStorage.setItem('theme', next); } catch (e) {}
 });
 
 // If the visitor hasn't picked a theme, follow their device when it switches (e.g. auto dark mode at night).
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 darkQuery.addEventListener('change', (e) => {
-  if (!localStorage.getItem('theme')) root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (err) {}
+  if (!saved) root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
 });
 
 // Footer year
